@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .profile-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .profile-header {
+      background: linear-gradient(90deg, #0078d7, #00bcd4);
+      padding: 2rem 1rem;
+      color: #fff;
+    }
+
+    .profile-header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+      object-fit: cover;
+    }
+
+    .profile-body {
+      padding: 1.5rem;
+      text-align: left;
+    }
+
+    h2 {
+      margin-bottom: 0.25rem;
+    }
+
+    .info {
+      margin-bottom: 0.75rem;
+    }
+
+    .info strong {
+      display: inline-block;
+      width: 120px;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    @media (max-width: 400px) {
+      .profile-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <div class="profile-header">
+      <img src="https://i.pravatar.cc/100?img=12" alt="Student Photo">
+      <h2>Babulal </h2>
+      <p>Computer Science Student</p>
+    </div>
+
+    <div class="profile-body">
+      <div class="info"><strong>Student ID:</strong> 2025CS123</div>
+      <div class="info"><strong>Email:</strong> babulal@example.com</div>
+      <div class="info"><strong>Phone:</strong> +91 98765 43210</div>
+      <div class="info"><strong>Department:</strong> Computer Science</div>
+      <div class="info"><strong>Semester:</strong> 7th</div>
+      <div class="info"><strong>CGPA:</strong> 8.9</div>
+    </div>
+  </div>
+
+  <footer>
+    Made with ❤️ by Babulal | DevOps Exam Demo
+  </footer>
+
+</body>
+</html>
